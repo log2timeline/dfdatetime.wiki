@@ -1,5 +1,5 @@
 dfDateTime, or Digital Forensics date and time, provides date and time 
-objects to preserve [accuracy and precision](https://en.wikipedia.org/wiki/Accuracy_and_precision#ISO_Definition_.28ISO_5725.29).
+objects to preserve [accuracy and precision](https://github.com/log2timeline/dfdatetime/wiki/Accuracy-and-precision).
 
 dfDateTime is currently implemented as a Python module. A packaged version can be found on the [Downloads](https://github.com/log2timeline/dfdatetime/releases) page.
 
