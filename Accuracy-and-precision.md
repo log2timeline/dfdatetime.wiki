@@ -1,0 +1,18 @@
+## Accuracy and precision
+
+* **accuracy** is used to describe the closeness of a measurement to the true value;
+* **precision** is the closeness of agreement among a set of results.
+
+In NTFS data and time values are stored using a [FILETIME structure](https://msdn.microsoft.com/en-us/library/windows/desktop/ms724284(v=vs.85).aspx). The FILETIME structure stores a date and time value as a 64-bit integer that represents the number of 100-nanosecond intervals since January 1, 1601 (UTC). This provides an upper bound of a 100-nanosecond interval **data granularity**. For disambiguation we'll refer to this as **datetime storage granularity**.
+
+However this does not have to mean that the actual value stored within the FILETIME structure has a 100-nanosecond interval data granularity. E.g. the FILETIME MSDN article also mentions that on NTFS, the access time has a **resolution** of 1 hour. For disambiguation the term resolution is comparable with that of [Display resolution](https://en.wikipedia.org/wiki/Display_resolution) or [Audio resolution](https://en.wikipedia.org/wiki/Audio_bit_depth), we'll refer to this as **datetime value granularity**.
+
+The FILETIME MSDN article also mentions that some values should be interpreted not date and time values e.g. 0xFFFFFFFF can be used to specify that a file's previous access time should be preserved, or 0 to specify that the date and time value is not set. For disambiguation we'll refer to this as **datetime value semantics** (in other words meaning or representation).
+
+## References
+
+* [Wikipedia: Accuracy and precision](https://en.wikipedia.org/wiki/Accuracy_and_precision)
+* [Wikipedia: Granularity - Data Granularity](https://en.wikipedia.org/wiki/Granularity#Data_granularity)
+* [Wikipedia: Semantics](https://en.wikipedia.org/wiki/Semantics)
+* [FILETIME structure](https://msdn.microsoft.com/en-us/library/windows/desktop/ms724284(v=vs.85).aspx)
+* [Precision and accuracy of DateTime](https://blogs.msdn.microsoft.com/ericlippert/2010/04/08/precision-and-accuracy-of-datetime/), by Eric Lippert, April 8, 2010
