@@ -7,7 +7,7 @@ In NTFS data and time values are stored using a [FILETIME structure](https://msd
 
 However this does not have to mean that the actual value stored within the FILETIME structure has a 100-nanosecond interval data granularity. E.g. the FILETIME MSDN article also mentions that on NTFS, the access time has a **resolution** of 1 hour. For disambiguation the term resolution is comparable with that of [Display resolution](https://en.wikipedia.org/wiki/Display_resolution) or [Audio resolution](https://en.wikipedia.org/wiki/Audio_bit_depth), we'll refer to this as **datetime value granularity**.
 
-The FILETIME MSDN article also mentions that some values should be interpreted not date and time values e.g. 0xFFFFFFFF can be used to specify that a file's previous access time should be preserved, or 0 to specify that the date and time value is not set. For disambiguation we'll refer to this as **datetime value semantics** (in other words meaning or representation).
+The FILETIME MSDN article also mentions that some values should be interpreted not as date and time values e.g. 0xFFFFFFFF can be used to specify that a file's previous access time should be preserved, or 0 to specify that the date and time value is not set. For disambiguation we'll refer to this as **datetime value semantics** (in other words meaning or representation).
 
 ## Digital forensics significance
 
