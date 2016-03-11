@@ -15,4 +15,4 @@ For more information see:
 
 [Travis-CI](https://travis-ci.org/) | [AppVeyor](https://ci.appveyor.com) | [Coveralls](https://coveralls.io/)
 --- | --- | --- 
-[![Build Status](https://travis-ci.org/log2timeline/dfdatetime.svg)](https://travis-ci.org/log2timeline/dfdatetime) | [![Build status](https://ci.appveyor.com/api/projects/status/v7y23kxiytp1vhvb?svg=true)](https://ci.appveyor.com/project/joachimmetz/dfdatetime) | [![Coverage Status](https://coveralls.io/repos/log2timeline/dfdatetime/badge.svg?branch=master&service=github)](https://coveralls.io/github/log2timeline/dfdatetime?branch=master)
+[![Build Status](https://travis-ci.org/log2timeline/dfdatetime.svg)](https://travis-ci.org/log2timeline/dfdatetime) | [![Build status](https://ci.appveyor.com/api/projects/status/qeqfd22kbnosl6uk?svg=true)](https://ci.appveyor.com/project/joachimmetz/dfdatetime) | [![Coverage Status](https://coveralls.io/repos/log2timeline/dfdatetime/badge.svg?branch=master&service=github)](https://coveralls.io/github/log2timeline/dfdatetime?branch=master)
