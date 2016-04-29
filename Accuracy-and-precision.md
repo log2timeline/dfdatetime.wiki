@@ -22,4 +22,5 @@ Another aspect relevant to digital forensic analysis is how to represent a datet
 * [Wikipedia: Granularity - Data Granularity](https://en.wikipedia.org/wiki/Granularity#Data_granularity)
 * [Wikipedia: Semantics](https://en.wikipedia.org/wiki/Semantics)
 * [FILETIME structure](https://msdn.microsoft.com/en-us/library/windows/desktop/ms724284(v=vs.85).aspx)
+* [File Times](https://msdn.microsoft.com/en-us/library/windows/desktop/ms724290(v=vs.85).aspx)
 * [Precision and accuracy of DateTime](https://blogs.msdn.microsoft.com/ericlippert/2010/04/08/precision-and-accuracy-of-datetime/), by Eric Lippert, April 8, 2010
