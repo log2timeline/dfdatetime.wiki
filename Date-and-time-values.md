@@ -36,9 +36,9 @@ Offset | Size | Description
 0 | 4 | lower 32-bit of the 64-bit timestamp
 4 | 4 | upper 32-bit of the 64-bit timestamp
 
-The FILETIME should be treated as a structure when stored but at runtime can be combined into a 64-bit integer containing the FILETIME as a timestamp.
+The FILETIME should be treated as a structure when stored and passed to Windows API functions. Howeverit can be combined into a 64-bit integer, which will be indicated as a FILETIME timestamp.
 
-Certain values of FILETIME such as 0xffffffff, 0xffffffff for the SetFileTime Windows API function are overloaded with a special meaning.
+Certain values of FILETIME such as { 0xffffffff, 0xffffffff } for the SetFileTime Windows API function are overloaded with a special meaning.
 
 ### Also see
 
