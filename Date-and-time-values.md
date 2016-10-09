@@ -1,3 +1,7 @@
+* [Terminology](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#terminology)
+* [FILETIME](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#filetime)
+* [SYSTEMTIME](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#systemtime)
+
 ## Terminology
 
 **Epoch**: the term epoch in the context of date and time values refers to a reference date.
