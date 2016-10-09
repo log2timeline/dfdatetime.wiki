@@ -72,7 +72,7 @@ Offset | Size | Description
 --- | --- | --- 
 0 | 4 or 8 | timestamp, containing the number of seconds before (when negative) or after (when positive) 1970-01-01 00:00:00 (or POSIX or Unix epoch)
 
-An empty (or unset) POSIX timestamp can be represented by 0.
+An empty (or unset) POSIX timestamp can be represented by 0, however the meaning can differ depending on the context.
 
 ### Also see
 
