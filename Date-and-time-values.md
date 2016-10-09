@@ -1,6 +1,7 @@
 * [Terminology](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#terminology)
 * [FAT date and time](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#fat-date-and-time)
 * [FILETIME](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#filetime)
+* [HFS/HFS+ timestamp](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#hfshfs-timestamp)
 * [POSIX timestamp](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#posix-timestamp)
 * [SYSTEMTIME](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#systemtime)
 
