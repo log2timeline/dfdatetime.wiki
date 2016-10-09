@@ -23,9 +23,11 @@
 
 Attribute | Description
 --- | --- 
-Supported date range | 1601-01-01 00:00:00.000 through 
+Supported date range | 1601-01-01 00:00:00.000 through ...
 Storage granularity | 100-nanosecond intervals
 Time zone | externally represented
+
+The actual upper bound of the supported date range is unclear. Also see: [Latest possible FILETIME](http://stackoverflow.com/questions/9999393/latest-possible-filetime)
 
 ### Format
 
