@@ -27,7 +27,7 @@
 
 Attribute | Description
 --- | --- 
-Supported date range | 1601-01-01 00:00:00.000 through ...
+Supported date range | 1601-01-01 00:00:00.0000000 through ...
 Storage granularity | 100-nanosecond intervals
 Time zone | externally represented
 
