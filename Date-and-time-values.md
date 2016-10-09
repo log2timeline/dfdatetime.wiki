@@ -20,8 +20,29 @@
 
 ## FILETIME
 ### Characteristics
+
+Attribute | Description
+--- | --- 
+Supported date range | 1601-01-01 00:00:00.000 through 
+Storage granularity | 100-nanosecond intervals
+Time zone | externally represented
+
 ### Format
+
+The FILETIME structure is 8 bytes of size and consists of:
+
+Offset | Size | Description
+--- | --- | --- 
+0 | 4 | lower 32-bit of the 64-bit timestamp
+4 | 4 | upper 32-bit of the 64-bit timestamp
+
+The FILETIME should be treated as a structure when stored but at runtime can be combined into a 64-bit integer containing the FILETIME as a timestamp.
+
+Certain values of FILETIME such as 0xffffffff, 0xffffffff for the SetFileTime Windows API function are overloaded with a special meaning.
+
 ### Also see
+
+* [MSDN: FILETIME](https://msdn.microsoft.com/en-us/library/windows/desktop/ms724284(v=vs.85).aspx)
 
 ## HFS/HFS+ timestamp
 ### Characteristics
