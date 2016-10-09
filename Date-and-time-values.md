@@ -1,10 +1,52 @@
+## Terminology
+
+**Epoch**: the term epoch in the context of date and time values refers to a reference date.
+
+### Also see
+
+* [Wikipedia: Epoch](https://en.wikipedia.org/wiki/Epoch_(reference_date))
+
 ## FAT date and time
+### Characteristics
+### Format
+### Also see
 
 ## FILETIME
+### Characteristics
+### Format
+### Also see
 
 ## HFS/HFS+ timestamp
+### Characteristics
+### Format
+### Also see
 
 ## POSIX timestamp
+
+There multiple variants of the POSIX timestamp:
+
+* the `time_t` has different sizes and signs on different platforms
+* variants exist that store the timestamp in micro second precision instead of second precision
+
+### Characteristics
+
+Attribute | Description
+--- | --- 
+Supported date range | 1901-12-13 20:45:52 through 2038-01-19 03:14:07 (32-bit)
+Storage granularity | 1 second
+Time zone | externally represented
+
+### Format
+
+Offset | Size | Description
+--- | --- | --- 
+0 | 4 or 8 | timestamp, containing the number of seconds before or after 1970-01-01 00:00:00 (or POSIX or Unix epoch)
+
+An empty (or unset) POSIX timestamp can be represented by 0.
+
+### Also see
+
+* [Wikipedia: UNIX time](https://en.wikipedia.org/wiki/Unix_time)
 
 ## SYSTEMTIME
 ### Characteristics
@@ -29,6 +71,8 @@ Offset | Size | Description
 10 | 2 | minutes, ranging from 0 through 59
 12 | 2 | seconds, ranging from 0 through 59
 14 | 2 | milliseconds, ranging from 0 through 999
+
+An empty (or unset) SYSTEMTIME can be represented by 16x 0-byte values.
 
 ### Also see
 
