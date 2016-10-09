@@ -53,6 +53,9 @@ Certain values of FILETIME such as { 0xffffffff, 0xffffffff } for the SetFileTim
 * [MSDN: FILETIME](https://msdn.microsoft.com/en-us/library/windows/desktop/ms724284(v=vs.85).aspx)
 
 ## HFS timestamp
+
+Sometimes a distinction is made between HFS and HFS+ timestamps is that the former is stored in local time and the latter in UTC. Note that this behavior is highly depending on the context in which the timestamp is used.
+
 ### Characteristics
 
 Attribute | Description
@@ -68,8 +71,6 @@ Offset | Size | Description
 0 | 4 | timestamp, containing the number of seconds after 1904-01-01 00:00:00
 
 An empty (or unset) HFS timestamp can be represented by 0, however the meaning can differ depending on the context in which the timestamp is used.
-
-The distinction made between HFS and HFS+ timestamps is that the former is stored in local time and the latter in UTC. **Note:** that this behavior is highly depending on the context in which the timestamp is used.
 
 ### Also see
 
