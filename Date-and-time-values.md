@@ -44,16 +44,37 @@ Offset | Size | Description
 
 The FILETIME should be treated as a structure when stored and passed to Windows API functions. Howeverit can be combined into a 64-bit integer, which will be indicated as a FILETIME timestamp.
 
+An empty (or unset) FILETIME timestamp can be represented by 0, however the meaning can differ depending on the context in which the timestamp is used.
+
 Certain values of FILETIME such as { 0xffffffff, 0xffffffff } for the SetFileTime Windows API function are overloaded with a special meaning.
 
 ### Also see
 
 * [MSDN: FILETIME](https://msdn.microsoft.com/en-us/library/windows/desktop/ms724284(v=vs.85).aspx)
 
-## HFS/HFS+ timestamp
+## HFS timestamp
 ### Characteristics
+
+Attribute | Description
+--- | --- 
+Supported date range | 1904-01-01 00:00:00 through 2040-02-06 06:28:15
+Storage granularity | 1 second
+Time zone | externally represented
+
 ### Format
+
+Offset | Size | Description
+--- | --- | --- 
+0 | 4 | timestamp, containing the number of seconds after 1904-01-01 00:00:00
+
+An empty (or unset) HFS timestamp can be represented by 0, however the meaning can differ depending on the context in which the timestamp is used.
+
+The distinction made between HFS and HFS+ timestamps is that the former is stored in local time and the latter in UTC. **Note:** that this behavior is highly depending on the context in which the timestamp is used.
+
 ### Also see
+
+* [Wikipedia: HFS Plus](https://en.wikipedia.org/wiki/HFS_Plus)
+* [Technical Note TN1150 - HFS Plus Volume Format](http://dubeiko.com/development/FileSystems/HFSPLUS/tn1150.html#HFSPlusDates)
 
 ## POSIX timestamp
 
@@ -76,7 +97,7 @@ Offset | Size | Description
 --- | --- | --- 
 0 | 4 or 8 | timestamp, containing the number of seconds before (when negative) or after (when positive) 1970-01-01 00:00:00 (or POSIX or Unix epoch)
 
-An empty (or unset) POSIX timestamp can be represented by 0, however the meaning can differ depending on the context.
+An empty (or unset) POSIX timestamp can be represented by 0, however the meaning can differ depending on the context in which the timestamp is used.
 
 ### Also see
 
