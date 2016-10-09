@@ -45,7 +45,7 @@ Offset | Size | Description
 0 | 4 | lower 32-bit of the 64-bit timestamp
 4 | 4 | upper 32-bit of the 64-bit timestamp
 
-The FILETIME should be treated as a structure when stored and passed to Windows API functions. Howeverit can be combined into a 64-bit integer, which will be indicated as a FILETIME timestamp.
+The FILETIME should be treated as a structure when stored and passed to Windows API functions. However it can be combined into a 64-bit integer, which will be indicated as a FILETIME timestamp, containing the number of seconds after 1601-01-01 00:00:00.0000000.
 
 An empty (or unset) FILETIME timestamp can be represented by 0, however the meaning can differ depending on the context in which the timestamp is used.
 
