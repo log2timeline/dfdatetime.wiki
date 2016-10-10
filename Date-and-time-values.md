@@ -22,8 +22,34 @@
 
 ## FAT date and time
 ### Characteristics
+
+Attribute | Description
+--- | --- 
+Supported date range | 1980-01-01 00:00:00 through ...
+Storage granularity | 2-second intervals
+Time zone | externally represented
+
 ### Format
+
+The FAT (or DOS) date is a 16-bit value that consists of:
+
+Offset | Size | Description
+--- | --- | ---
+0.0 | 5 bits | day of month, where 1 is the first day of the month
+0.5 | 4 bits | month, where January is represented by 1
+0.9 | 7 bits | year, ranging from 1980 through 
+
+The FAT (or DOS) time is a 16-bit value that consists of:
+
+Offset | Size | Description
+--- | --- | ---
+0.0 | 5 bits | number of 2-second intervals, ranging from 0 through 29
+5-10 | 6 bits | minutes, ranging from 0 through 59
+11-15 | 5 bits | hours, ranging from 0 through 23
+
 ### Also see
+
+* [DosDateTimeToFileTime function](https://msdn.microsoft.com/en-us/library/windows/desktop/ms724247(v=vs.85).aspx)
 
 ## FILETIME
 ### Characteristics
