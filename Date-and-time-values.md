@@ -37,15 +37,15 @@ Offset | Size | Description
 --- | --- | ---
 0.0 | 5 bits | day of month, where 1 is the first day of the month
 0.5 | 4 bits | month, where January is represented by 1
-0.9 | 7 bits | year, ranging from 1980 through 
+1.1 | 7 bits | year, ranging from 1980 through 
 
 The FAT (or DOS) time is a 16-bit value that consists of:
 
 Offset | Size | Description
 --- | --- | ---
 0.0 | 5 bits | number of 2-second intervals, ranging from 0 through 29
-5-10 | 6 bits | minutes, ranging from 0 through 59
-11-15 | 5 bits | hours, ranging from 0 through 23
+0.5 | 6 bits | minutes, ranging from 0 through 59
+1.2 | 5 bits | hours, ranging from 0 through 23
 
 ### Also see
 
