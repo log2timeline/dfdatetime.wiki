@@ -25,9 +25,11 @@
 
 Attribute | Description
 --- | --- 
-Supported date range | 1980-01-01 00:00:00 through ...
+Supported date range | 1980-01-01 00:00:00 through 2107-12-31 23:59:58
 Storage granularity | 2-second intervals
 Time zone | externally represented
+
+Sometimes 2099-12-31 23:59:58 is defined as the upper bound of DOS date and time. Also see: [Time formatting and storage bugs - Year 2100](https://en.wikipedia.org/wiki/Time_formatting_and_storage_bugs#Year_2100)
 
 ### Format
 
@@ -49,6 +51,7 @@ Offset | Size | Description
 
 ### Also see
 
+* [Wikipedia: File Allocation Table](https://en.wikipedia.org/wiki/File_Allocation_Table)
 * [DosDateTimeToFileTime function](https://msdn.microsoft.com/en-us/library/windows/desktop/ms724247(v=vs.85).aspx)
 
 ## FILETIME
