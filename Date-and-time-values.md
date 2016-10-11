@@ -27,7 +27,7 @@ Attribute | Description
 --- | --- 
 Supported date range | 2001-01-01 00:00:00 through ...
 Storage granularity | 1 second with higher granularity in fractional part
-Time zone | externally represented
+Time zone | externally represented, typically UTC
 
 ### Format
 
@@ -47,7 +47,7 @@ Attribute | Description
 --- | --- 
 Supported date range | 1980-01-01 00:00:00 through 2107-12-31 23:59:58
 Storage granularity | 2-second intervals
-Time zone | externally represented
+Time zone | externally represented, typically local time
 
 Sometimes 2099-12-31 23:59:58 is defined as the upper bound of DOS date and time. Also see: [Time formatting and storage bugs - Year 2100](https://en.wikipedia.org/wiki/Time_formatting_and_storage_bugs#Year_2100)
 
@@ -81,7 +81,7 @@ Attribute | Description
 --- | --- 
 Supported date range | 1601-01-01 00:00:00.0000000 through ...
 Storage granularity | 100-nanosecond intervals
-Time zone | externally represented
+Time zone | externally represented, typically UTC
 
 The actual upper bound of the supported date range is unclear. Also see: [Latest possible FILETIME](http://stackoverflow.com/questions/9999393/latest-possible-filetime)
 
