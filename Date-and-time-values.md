@@ -22,10 +22,23 @@
 
 ## Cocoa timestamp
 ### Characteristics
+
+Attribute | Description
+--- | --- 
+Supported date range | 2001-01-01 00:00:00 through ...
+Storage granularity | 1 second with higher granularity in fractional part
+Time zone | externally represented
+
 ### Format
+
+Offset | Size | Description
+--- | --- | --- 
+0 | 4 or 8 | timestamp, floating point value containing the number of seconds after 2001-01-01 00:00:00
+
 ### Also see
 
-* [Apple Developer: About Dates and Times](https://developer.apple.com/library/content/documentation/Cocoa/Conceptual/DatesAndTimes/DatesAndTimes.html)
+* [Apple Developer: Dates](https://developer.apple.com/library/content/documentation/Cocoa/Conceptual/DatesAndTimes/Articles/dtDates.html)
+* [Apple Developer: NSDate](https://developer.apple.com/reference/foundation/nsdate)
 
 ## FAT date and time
 ### Characteristics
@@ -107,7 +120,7 @@ Time zone | externally represented
 
 Offset | Size | Description
 --- | --- | --- 
-0 | 4 | timestamp, containing the number of seconds after 1904-01-01 00:00:00
+0 | 4 | timestamp, integer value containing the number of seconds after 1904-01-01 00:00:00
 
 An empty (or unset) HFS timestamp can be represented by 0, however the meaning can differ depending on the context in which the timestamp is used.
 
@@ -135,7 +148,7 @@ Time zone | externally represented
 
 Offset | Size | Description
 --- | --- | --- 
-0 | 4 or 8 | timestamp, containing the number of seconds before (when negative) or after (when positive) 1970-01-01 00:00:00 (or POSIX or Unix epoch)
+0 | 4 or 8 | timestamp, integer value containing the number of seconds before (when negative) or after (when positive) 1970-01-01 00:00:00 (or POSIX or Unix epoch)
 
 An empty (or unset) POSIX timestamp can be represented by 0, however the meaning can differ depending on the context in which the timestamp is used.
 
