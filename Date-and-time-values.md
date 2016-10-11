@@ -1,5 +1,5 @@
 * [Terminology](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#terminology)
-* Cocoa
+* [Cocoa timestamp](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#cocoa-timestamp)
 * [FAT date and time](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#fat-date-and-time)
 * [FILETIME](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#filetime)
 * [HFS/HFS+ timestamp](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#hfshfs-timestamp)
@@ -19,6 +19,13 @@
 ### Also see
 
 * [Wikipedia: Epoch](https://en.wikipedia.org/wiki/Epoch_(reference_date))
+
+## Cocoa timestamp
+### Characteristics
+### Format
+### Also see
+
+* [Apple Developer: About Dates and Times](https://developer.apple.com/library/content/documentation/Cocoa/Conceptual/DatesAndTimes/DatesAndTimes.html)
 
 ## FAT date and time
 ### Characteristics
