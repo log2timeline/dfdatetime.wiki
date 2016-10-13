@@ -191,7 +191,7 @@ An empty (or unset) SYSTEMTIME can be represented by 16x 0-byte values.
 
 Attribute | Description
 --- | --- 
-Supported date range | 1601-01-01 00:00:00.000000 through ...
+Supported date range | ...
 Storage granularity | 1 microsecond
 Time zone | externally represented, typically UTC
 
@@ -199,6 +199,8 @@ Time zone | externally represented, typically UTC
 
 Offset | Size | Description
 --- | --- | --- 
-0 | 8 | timestamp, unsigned integer value containing the number of microseconds after 1601-01-01 00:00:00.000000
+0 | 8 | timestamp, signed integer value containing the number of microseconds after 1601-01-01 00:00:00.000000
 
 ### Also see
+
+* [Chromium source: time.h](https://chromium.googlesource.com/chromium/src/base/+/master/time/time.h#5)
