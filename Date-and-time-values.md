@@ -2,7 +2,7 @@
 * [Cocoa timestamp](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#cocoa-timestamp)
 * [FAT date and time](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#fat-date-and-time)
 * [FILETIME](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#filetime)
-* [HFS/HFS+ timestamp](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#hfshfs-timestamp)
+* [HFS timestamp](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#hfs-timestamp)
 * ISO 8601
 * [POSIX timestamp](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#posix-timestamp)
 * [SYSTEMTIME](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#systemtime)
