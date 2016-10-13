@@ -6,7 +6,7 @@
 * ISO 8601
 * [POSIX timestamp](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#posix-timestamp)
 * [SYSTEMTIME](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#systemtime)
-* WebKit
+* [WebKit timestamp](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#webkit-timestamp)
 
 ## Terminology
 
@@ -185,3 +185,19 @@ An empty (or unset) SYSTEMTIME can be represented by 16x 0-byte values.
 ### Also see
 
 * [MSDN: SYSTEMTIME](https://msdn.microsoft.com/en-us/library/windows/desktop/ms724950(v=vs.85).aspx)
+
+## WebKit timestamp### Characteristics
+
+Attribute | Description
+--- | --- 
+Supported date range | 1601-01-01 00:00:00.000000 through ...
+Storage granularity | 1 microsecond
+Time zone | externally represented, typically UTC
+
+### Format
+
+Offset | Size | Description
+--- | --- | --- 
+0 | 8 | timestamp, unsigned integer value containing the number of microseconds after 1601-01-01 00:00:00.000000
+
+### Also see
