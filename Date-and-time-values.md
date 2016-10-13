@@ -186,7 +186,8 @@ An empty (or unset) SYSTEMTIME can be represented by 16x 0-byte values.
 
 * [MSDN: SYSTEMTIME](https://msdn.microsoft.com/en-us/library/windows/desktop/ms724950(v=vs.85).aspx)
 
-## WebKit timestamp### Characteristics
+## WebKit timestamp
+### Characteristics
 
 Attribute | Description
 --- | --- 
