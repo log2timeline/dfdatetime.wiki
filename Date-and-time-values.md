@@ -199,7 +199,7 @@ Time zone | externally represented, typically UTC
 
 Offset | Size | Description
 --- | --- | --- 
-0 | 8 | timestamp, signed integer value containing the number of microseconds after 1601-01-01 00:00:00.000000
+0 | 8 | timestamp, signed integer value containing the number of microseconds before (when negative) or after (when positive) 1601-01-01 00:00:00.000000
 
 ### Also see
 
