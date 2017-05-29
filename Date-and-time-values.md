@@ -11,15 +11,17 @@
 
 ## Terminology
 
-**Epoch**: the term epoch in the context of date and time values refers to a reference date.
+**Calendar**: a system of organising days.
 
-**Leap second**:
+**Epoch**: a reference point from which time is measured.
 
-**Calendar**:
+**Leap second**: a leap second is a one-second adjustment that is occasionally applied to Coordinated Universal Time (UTC) in order to keep its time of day close to the mean solar time.
 
 ### Also see
 
+* [Wikipedia: Calendar](https://en.wikipedia.org/wiki/Calendar)
 * [Wikipedia: Epoch](https://en.wikipedia.org/wiki/Epoch_(reference_date))
+* [Wikipedia: Leap second](https://en.wikipedia.org/wiki/Leap_second)
 
 ## Cocoa timestamp
 ### Characteristics
