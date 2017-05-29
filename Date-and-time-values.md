@@ -9,6 +9,7 @@
 * [POSIX timestamp](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#posix-timestamp)
 * [RFC2579 date-time](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#rfc2579-date-time)
 * [SYSTEMTIME](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#systemtime)
+* [UUID version 1 time](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#uuid-version-1-time)
 * [WebKit timestamp](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#webkit-timestamp)
 
 ## Terminology
@@ -258,6 +259,28 @@ An empty (or unset) SYSTEMTIME can be represented by 16x 0-byte values.
 ### Also see
 
 * [MSDN: SYSTEMTIME](https://msdn.microsoft.com/en-us/library/windows/desktop/ms724950(v=vs.85).aspx)
+
+## UUID version 1 time
+### Characteristics
+
+Attribute | Description
+--- | --- 
+Supported date range | 1582-10-15 00:00:00.0000000 through ...
+Storage granularity | 100-nanosecond intervals
+Time zone | externally represented, typically UTC
+
+### Format
+
+Offset | Size | Description
+--- | --- | --- 
+0 | 60-bits | integer value, containing the number of 100-nanosecond intervals since 1582-10-15 00:00:00
+7.4 | 4-bits | version
+8.0 | 16-bits | UUID version (variant) and clock sequence
+10.0 | 48-bits | node identifier (typically a MAC address in UUID version 1)
+
+### Also see
+
+* [Wikipedia: Universally unique identifier](https://en.wikipedia.org/wiki/Universally_unique_identifier)
 
 ## WebKit timestamp
 ### Characteristics
