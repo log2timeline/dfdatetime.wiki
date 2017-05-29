@@ -5,6 +5,7 @@
 * [FILETIME](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#filetime)
 * [HFS timestamp](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#hfs-timestamp)
 * ISO 8601
+* [Java timestamp](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#java-timestamp)
 * [POSIX timestamp](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#posix-timestamp)
 * [RFC2579 date-time](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#rfc2579-date-time)
 * [SYSTEMTIME](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#systemtime)
@@ -151,6 +152,25 @@ An empty (or unset) HFS timestamp can be represented by 0, however the meaning c
 
 * [Wikipedia: HFS Plus](https://en.wikipedia.org/wiki/HFS_Plus)
 * [Technical Note TN1150 - HFS Plus Volume Format](http://dubeiko.com/development/FileSystems/HFSPLUS/tn1150.html#HFSPlusDates)
+
+## Java timestamp
+### Characteristics
+
+Attribute | Description
+--- | --- 
+Supported date range | ...
+Storage granularity | 1 millisecond
+Time zone | externally represented
+
+### Format
+
+Offset | Size | Description
+--- | --- | --- 
+0 | 8 | timestamp, integer value containing the number of milliseconds before (when negative) or after (when positive) 1970-01-01 00:00:00.000 (or POSIX or Unix epoch)
+
+### Also see:
+
+* [Class java.util.Date](https://docs.oracle.com/javase/8/docs/api/java/util/Date.html)
 
 ## POSIX timestamp
 
