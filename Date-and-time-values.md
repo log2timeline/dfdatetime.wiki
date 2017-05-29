@@ -163,7 +163,7 @@ An empty (or unset) POSIX timestamp can be represented by 0, however the meaning
 Attribute | Description
 --- | --- 
 Supported date range | 0-01-01 00:00:00.0 through 65536-12-31 23:59:59.9
-Storage granularity | 1 decisecond (100th of milliseconds)
+Storage granularity | 1 decisecond (100 milliseconds)
 Time zone | internally represented as [+-]hh:mm from UTC
 
 ### Format
