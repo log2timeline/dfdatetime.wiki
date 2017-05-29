@@ -1,5 +1,6 @@
 * [Terminology](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#terminology)
 * [Cocoa timestamp](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#cocoa-timestamp)
+* [Delphi TDateTime](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#delphi-tdatetime)
 * [FAT date and time](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#fat-date-and-time)
 * [FILETIME](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#filetime)
 * [HFS timestamp](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#hfs-timestamp)
@@ -36,12 +37,31 @@ Time zone | externally represented, typically UTC
 
 Offset | Size | Description
 --- | --- | --- 
-0 | 4 or 8 | timestamp, floating point value containing the number of seconds after 2001-01-01 00:00:00
+0 | 4 or 8 | timestamp, floating point value containing the number of seconds since 2001-01-01 00:00:00
 
 ### Also see
 
 * [Apple Developer: Dates](https://developer.apple.com/library/content/documentation/Cocoa/Conceptual/DatesAndTimes/Articles/dtDates.html)
 * [Apple Developer: NSDate](https://developer.apple.com/reference/foundation/nsdate)
+
+## Delphi TDateTime
+### Characteristics
+
+Attribute | Description
+--- | --- 
+Supported date range | ... through 9999-12-31 23:59:59.999
+Storage granularity | 1 day with higher granularity in fractional part
+Time zone | externally represented, typically UTC
+
+### Format
+
+Offset | Size | Description
+--- | --- | --- 
+0 | 4 | timestamp, floating point value containing the number of days since 1899-12-30 00:00:00
+
+### Also see
+
+* [Embarcadero: System.TDateTime](http://docwiki.embarcadero.com/Libraries/XE3/en/System.TDateTime)
 
 ## FAT date and time
 ### Characteristics
@@ -97,7 +117,7 @@ Offset | Size | Description
 0 | 4 | lower 32-bit of the 64-bit timestamp
 4 | 4 | upper 32-bit of the 64-bit timestamp
 
-The FILETIME should be treated as a structure when stored and passed to Windows API functions. However it can be combined into a 64-bit integer, which will be indicated as a FILETIME timestamp, containing the number of seconds after 1601-01-01 00:00:00.0000000.
+The FILETIME should be treated as a structure when stored and passed to Windows API functions. However it can be combined into a 64-bit integer, which will be indicated as a FILETIME timestamp, containing the number of seconds since 1601-01-01 00:00:00.0000000.
 
 An empty (or unset) FILETIME timestamp can be represented by 0, however the meaning can differ depending on the context in which the timestamp is used.
 
@@ -123,7 +143,7 @@ Time zone | externally represented
 
 Offset | Size | Description
 --- | --- | --- 
-0 | 4 | timestamp, integer value containing the number of seconds after 1904-01-01 00:00:00
+0 | 4 | timestamp, integer value containing the number of seconds since 1904-01-01 00:00:00
 
 An empty (or unset) HFS timestamp can be represented by 0, however the meaning can differ depending on the context in which the timestamp is used.
 
