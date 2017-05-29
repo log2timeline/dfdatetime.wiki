@@ -5,6 +5,7 @@
 * [HFS timestamp](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#hfs-timestamp)
 * ISO 8601
 * [POSIX timestamp](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#posix-timestamp)
+* [RFC2579 date-time](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#rfc2579-date-time)
 * [SYSTEMTIME](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#systemtime)
 * [WebKit timestamp](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#webkit-timestamp)
 
@@ -155,6 +156,36 @@ An empty (or unset) POSIX timestamp can be represented by 0, however the meaning
 ### Also see
 
 * [Wikipedia: UNIX time](https://en.wikipedia.org/wiki/Unix_time)
+
+## RFC2579 date-time
+### Characteristics
+
+Attribute | Description
+--- | --- 
+Supported date range | 0-01-01 00:00:00.0 through 65536-12-31 23:59:59.9
+Storage granularity | 1 decisecond (100th of milliseconds)
+Time zone | internally represented as [+-]hh:mm from UTC
+
+### Format
+
+The RFC2579 date-time structure is 11 bytes of size and consists of:
+
+Offset | Size | Description
+--- | --- | --- 
+0 | 2 | year, ranging from 0 through 65536
+2 | 1 | month, where January is represented by 1
+3 | 1 | day of month, where 1 is the first day of the month
+4 | 1 | hours, ranging from 0 through 23
+5 | 1 | minutes, ranging from 0 through 59
+6 | 1 | seconds, ranging from 0 through 59
+7 | 1 | deciseconds, ranging from 0 through 9
+8 | 1 | direction from UTC, "+" or "-"
+9 | 1 | hours from UTC, ranging from 0 through 13
+10 | 1 | minutes from UTC, ranging from 0 through 59
+
+### Also see
+
+* [RFC2579](https://tools.ietf.org/html/rfc2579)
 
 ## SYSTEMTIME
 ### Characteristics
