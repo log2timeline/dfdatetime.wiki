@@ -13,6 +13,6 @@ For more information see:
 
 ### Project status
 
-[Travis-CI](https://travis-ci.org/) | [AppVeyor](https://ci.appveyor.com) | [Coveralls](https://coveralls.io/)
---- | --- | --- 
-[![Build Status](https://travis-ci.org/log2timeline/dfdatetime.svg)](https://travis-ci.org/log2timeline/dfdatetime) | [![Build status](https://ci.appveyor.com/api/projects/status/qeqfd22kbnosl6uk?svg=true)](https://ci.appveyor.com/project/joachimmetz/dfdatetime) | [![Coverage Status](https://coveralls.io/repos/github/log2timeline/dfdatetime/badge.svg?branch=master)](https://coveralls.io/github/log2timeline/dfdatetime?branch=master)
+[Travis-CI](https://travis-ci.org/) | [AppVeyor](https://ci.appveyor.com) | [Coveralls](https://coveralls.io/) | [PyPI](https://pypi.python.org/pypi)
+--- | --- | --- | --- 
+[![Build Status](https://travis-ci.org/log2timeline/dfdatetime.svg)](https://travis-ci.org/log2timeline/dfdatetime) | [![Build status](https://ci.appveyor.com/api/projects/status/qeqfd22kbnosl6uk?svg=true)](https://ci.appveyor.com/project/joachimmetz/dfdatetime) | [![Coverage Status](https://coveralls.io/repos/github/log2timeline/dfdatetime/badge.svg?branch=master)](https://coveralls.io/github/log2timeline/dfdatetime?branch=master) | [![PyPI version](https://badge.fury.io/py/dfdatetime.svg)](https://badge.fury.io/py/dfdatetime)
