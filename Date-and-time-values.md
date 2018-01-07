@@ -182,7 +182,7 @@ The OLE Automated date is also known as Floatingtime or Application time.
 
 Attribute | Description
 --- | --- 
-Supported date range | 
+Supported date range | ...
 Storage granularity | 1 day with fragment
 Time zone | externally represented
 
