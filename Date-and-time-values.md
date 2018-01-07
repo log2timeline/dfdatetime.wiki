@@ -6,6 +6,7 @@
 * [HFS timestamp](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#hfs-timestamp)
 * ISO 8601
 * [Java timestamp](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#java-timestamp)
+* [OLE Automated date](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#ole-automated-date)
 * [POSIX timestamp](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#posix-timestamp)
 * [RFC2579 date-time](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#rfc2579-date-time)
 * [SYSTEMTIME](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#systemtime)
@@ -172,6 +173,24 @@ Offset | Size | Description
 ### Also see:
 
 * [Class java.util.Date](https://docs.oracle.com/javase/8/docs/api/java/util/Date.html)
+
+## OLE Automated date
+
+The OLE Automated date is also known as Floatingtime or Application time. 
+
+### Characteristics
+
+Attribute | Description
+--- | --- 
+Supported date range | 
+Storage granularity | 1 day with fragment
+Time zone | externally represented
+
+### Format
+
+Offset | Size | Description
+--- | --- | --- 
+0 | 8 | timestamp, floating-point value containing the number of days before (when negative) or after (when positive) 1889-12-30. The fractional part represents the fraction of a day since midnight.
 
 ## POSIX timestamp
 
