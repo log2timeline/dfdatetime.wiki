@@ -1,4 +1,5 @@
 * [Terminology](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#terminology)
+* [APFS timestamp](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#apfs-timestamp)
 * [Cocoa timestamp](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#cocoa-timestamp)
 * [Delphi TDateTime](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#delphi-tdatetime)
 * [FAT date and time](https://github.com/log2timeline/dfdatetime/wiki/Date-and-time-values#fat-date-and-time)
@@ -26,6 +27,21 @@
 * [Wikipedia: Calendar](https://en.wikipedia.org/wiki/Calendar)
 * [Wikipedia: Epoch](https://en.wikipedia.org/wiki/Epoch_(reference_date))
 * [Wikipedia: Leap second](https://en.wikipedia.org/wiki/Leap_second)
+
+## APFS timestamp
+### Characteristics
+
+Attribute | Description
+--- | --- 
+Supported date range | ...
+Storage granularity | 1 nanosecond
+Time zone | externally represented
+
+### Format
+
+Offset | Size | Description
+--- | --- | --- 
+0 | 8 | timestamp, integer value containing the number of nanoseconds before (when negative) or after (when positive) 1970-01-01 00:00:00.000 (or POSIX or Unix epoch)
 
 ## Cocoa timestamp
 ### Characteristics
@@ -197,7 +213,7 @@ Offset | Size | Description
 There multiple variants of the POSIX timestamp:
 
 * the `time_t` has different sizes and signs on different platforms
-* variants exist that store the timestamp in micro second precision instead of second precision
+* variants exist that store the timestamp in milliseconds (Java), microsecond and nanoseconds (APFS) precision instead of second precision
 
 ### Characteristics
 
