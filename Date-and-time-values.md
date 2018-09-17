@@ -35,7 +35,7 @@ Attribute | Description
 --- | --- 
 Supported date range | 1677-09-21 00:12:43.145224192 through 2262-04-11 23:47:16.854775807
 Storage granularity | 1 nanosecond
-Time zone | externally represented
+Time zone | externally represented, typically UTC
 
 ### Format
 
@@ -48,7 +48,7 @@ Offset | Size | Description
 
 Attribute | Description
 --- | --- 
-Supported date range | 2001-01-01 00:00:00 through ...
+Supported date range | ...
 Storage granularity | 1 second with higher granularity in fractional part
 Time zone | externally represented, typically UTC
 
