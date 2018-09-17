@@ -33,7 +33,7 @@
 
 Attribute | Description
 --- | --- 
-Supported date range | ...
+Supported date range | 1677-09-21 00:12:43.145224192 through 2262-04-11 23:47:16.854775807
 Storage granularity | 1 nanosecond
 Time zone | externally represented
 
