@@ -11,7 +11,7 @@ Or directly packaged with different package managers:
 
 dfDateTime depends on various other projects to provide format support. These currently are:
 
-* Python 2.7 (or later) or Python 3.4 (or later)
+* Python 2.7 or Python 3.4 (or later)
 
 # Building
 
