@@ -13,6 +13,6 @@ For more information see:
 
 ### Project status
 
-[Travis-CI](https://travis-ci.org/) | [AppVeyor](https://ci.appveyor.com) | [Codecov](https://codecov.io/) | [PyPI](https://pypi.python.org/pypi)
+[Travis-CI](https://travis-ci.com/) | [AppVeyor](https://ci.appveyor.com) | [Codecov](https://codecov.io/) | [PyPI](https://pypi.python.org/pypi)
 --- | --- | --- | --- 
-[![Build Status](https://travis-ci.org/log2timeline/dfdatetime.svg)](https://travis-ci.org/log2timeline/dfdatetime) | [![Build status](https://ci.appveyor.com/api/projects/status/6ppicwxnyv51a6m5/branch/master?svg=true)](https://ci.appveyor.com/project/Log2timeline/dfdatetime/branch/master) | [![codecov](https://codecov.io/gh/log2timeline/dfdatetime/branch/master/graph/badge.svg)](https://codecov.io/gh/log2timeline/dfdatetime) | [![PyPI version](https://badge.fury.io/py/dfdatetime.svg)](https://badge.fury.io/py/dfdatetime)
+[![Build Status](https://travis-ci.com/log2timeline/dfdatetime.svg)](https://travis-ci.com/log2timeline/dfdatetime) | [![Build status](https://ci.appveyor.com/api/projects/status/6ppicwxnyv51a6m5/branch/master?svg=true)](https://ci.appveyor.com/project/Log2timeline/dfdatetime/branch/master) | [![codecov](https://codecov.io/gh/log2timeline/dfdatetime/branch/master/graph/badge.svg)](https://codecov.io/gh/log2timeline/dfdatetime) | [![PyPI version](https://badge.fury.io/py/dfdatetime.svg)](https://badge.fury.io/py/dfdatetime)
