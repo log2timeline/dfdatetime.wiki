@@ -11,5 +11,5 @@ For more information see:
 ### Project status
 
 Status | [Codecov](https://codecov.io/) | [Read the Docs](https://readthedocs.org/) | [PyPI](https://pypi.python.org/pypi)
---- | --- | --- | --- | ---
+--- | --- | --- | ---
 ![test_tox](https://github.com/log2timeline/dfdatetime/workflows/test_tox/badge.svg) | [![codecov](https://codecov.io/gh/log2timeline/dfdatetime/branch/master/graph/badge.svg)](https://codecov.io/gh/log2timeline/dfdatetime) | [![Documentation Status](https://readthedocs.org/projects/dfdatetime/badge/?version=latest)](https://dfdatetime.readthedocs.io/en/latest/?badge=latest) | [![PyPI version](https://badge.fury.io/py/dfdatetime.svg)](https://badge.fury.io/py/dfdatetime)
